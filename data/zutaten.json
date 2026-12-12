@@ -604,6 +604,14 @@
 "a": "Trockenware & Backen",
 "pc": 12
 },
+"tortillachips": {
+"n": "Tortilla-Chips",
+"kcal": 490,
+"p": 7,
+"c": 62,
+"f": 23,
+"a": "Trockenware & Backen"
+},
 "zucker": {
 "n": "Zucker",
 "kcal": 400,

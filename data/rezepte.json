@@ -56,7 +56,7 @@
    "Mayonnaise, Honig, Barbecue-Soße, Senf und 1–2 TL Zitronensaft glatt verrühren. Abschmecken und nach Wunsch mehr Zitronensaft zugeben.",
    "Abgedeckt mindestens 30 Min. kalt stellen, damit sich die Aromen verbinden. Hält sich im Kühlschrank ca. 1 Woche."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Zitrone auspressen (Saft beiseitestellen).",
    "Mayonnaise, Honig, Barbecue-Soße, Senf und 1–2 TL Zitronensaft in den Mixtopf geben, 10 Sek./Stufe 3 verrühren.",
@@ -64,9 +64,7 @@
   ],
   "veg": null,
   "bild": "a small bowl of creamy golden honey mustard barbecue dipping sauce with crispy chicken strips beside it",
-  "fragen": [
-   "Auf dem Screenshot steht keine Zubereitung. Passt mein Vorschlag (alles verrühren, 30 Min. kalt stellen)?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -119,13 +117,11 @@
     "r": "ganz"
    },
    {
-    "a": 4,
-    "u": "Stk",
-    "i": "tostada",
-    "n": "Tostada (knusprige Maistortilla, 13 cm)",
-    "np": "Tostadas (knusprige Maistortillas, 13 cm)",
-    "x": "Ersatz: eine Handvoll Tortilla-Chips pro Wrap",
-    "r": "ganz"
+    "a": 60,
+    "u": "g",
+    "i": "tortillachips",
+    "n": "Tortilla-Chips",
+    "x": "eine Handvoll pro Wrap, statt Tostadas"
    },
    {
     "a": 2,
@@ -157,11 +153,11 @@
    "Salat in feine Streifen schneiden, Tomate würfeln.",
    "Hackfleisch in einer großen Pfanne ohne Fett krümelig braten (ca. 6–8 Min.). Taco-Gewürz und Wasser einrühren und 3–4 Min. köcheln, bis die Flüssigkeit fast verdampft ist.",
    "Eine Tortilla in 4 Stücke schneiden (zum Abdecken). Die übrigen 4 Tortillas kurz in der Mikrowelle erwärmen, damit sie biegsam sind.",
-   "In die Mitte jeder Tortilla je ¼ der Käsesoße und des Hackfleischs geben, eine Tostada darauflegen, saure Sahne, Salat und Tomate darauf verteilen und mit einem Tortilla-Stück abdecken.",
+   "In die Mitte jeder Tortilla je ¼ der Käsesoße und des Hackfleischs geben, eine Handvoll Tortilla-Chips darauf verteilen, saure Sahne, Salat und Tomate darauf verteilen und mit einem Tortilla-Stück abdecken.",
    "Den Rand der Tortilla rundherum in Falten über die Füllung klappen, sodass ein Päckchen entsteht.",
    "Mit der Faltseite nach unten in einer Pfanne bei mittlerer Hitze ohne Fett 2–3 Min. pro Seite goldbraun braten. Halbieren und sofort servieren."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Eisbergsalat in Stücken in den Mixtopf, 3 Sek./Stufe 4 zerkleinern, umfüllen. Tomate halbiert in den Mixtopf, 2 Sek./Stufe 4, umfüllen.",
    "Hackfleisch in den Mixtopf, im Modus „Anbraten“ 8 Min./160 °C ohne Messbecher anbraten.",
@@ -170,10 +166,7 @@
   ],
   "veg": "Statt Rinderhack Sojahack verwenden (gleiche Menge) oder 2 Dosen Kidneybohnen, abgespült und grob zerdrückt.",
   "bild": "two halved crunchwraps showing layers of seasoned ground beef, nacho cheese, crispy tostada, lettuce and tomato, golden grilled hexagon-shaped tortilla",
-  "fragen": [
-   "Auch hier fehlt die Zubereitung auf dem Screenshot. Ist die klassische Variante (in der Pfanne braten) für dich okay?",
-   "Tostadas gibt es in Deutschland selten. Passt Tortilla-Chips als Ersatz?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -246,16 +239,14 @@
    "Alle Zutaten in einer Schüssel glatt verrühren.",
    "Abgedeckt mindestens 30 Min. (besser über Nacht) kalt stellen. Hält sich im Kühlschrank ca. 1 Woche."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Alle Zutaten in den Mixtopf geben, 15 Sek./Stufe 3 verrühren.",
    "Umfüllen und mindestens 30 Min. kalt stellen."
   ],
   "veg": null,
   "bild": "a small glass jar of creamy pink burger sauce with visible pickle relish, a spoon, and a cheeseburger blurred in the background",
-  "fragen": [
-   "Keine Zubereitung auf dem Screenshot: Passt „alles verrühren und kalt stellen“?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -747,7 +738,7 @@
    "Alles an den Rand schieben, Eiklar in die Mitte gießen, stocken lassen und zerteilen.",
    "Garnelen, Sojasoße und scharfe Soße unterrühren und sofort servieren."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Gemüsemischung und Blumenkohlreis in den Gareinsatz, Garnelen in den Varoma-Behälter legen.",
    "500 g Wasser in den Mixtopf, Gareinsatz einhängen, Varoma aufsetzen und 12 Min./Varoma/Stufe 1 garen. Wasser abgießen.",
@@ -755,9 +746,7 @@
   ],
   "veg": "Garnelen durch festen Tofu oder Edamame ersetzen (gleiche Menge).",
   "bild": "a big bowl of egg fried rice with plump king prawns, mixed vegetables and cauliflower rice, chopsticks resting on the bowl",
-  "fragen": [
-   "Keine Zubereitung auf dem Screenshot. Passt mein Pfannen-Vorschlag?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -1160,9 +1149,8 @@
   },
   "veg": null,
   "bild": "squares of no-bake cookie dough protein bars with a glossy dark chocolate top layer and mini chocolate chips, stacked on parchment",
-  "fragen": [
-   "Die Anleitung ist auf dem Screenshot abgeschnitten. Mein Vorschlag: Form 20 × 20 cm, 1 Std. kühlen. Passt das, oder hast du einen zweiten Screenshot?"
-  ],
+  "hinweis": "Die Anleitung war auf dem Screenshot abgeschnitten. Ab Schritt 3 ist sie ergänzt.",
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -1266,7 +1254,7 @@
    "Teig auf der bemehlten Fläche zu einem ca. 3 cm hohen Kreis formen und in 8 Tortenstücke schneiden. Mit etwas Abstand aufs Blech legen.",
    "Mit Milch bestreichen und 18–20 Min. goldbraun backen."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Ofen auf 220 °C vorheizen.",
    "Cheddar in Stücken in den Mixtopf, 8 Sek./Stufe 7 reiben. Frühlingszwiebeln zugeben, 3 Sek./Stufe 5, umfüllen.",
@@ -1285,9 +1273,7 @@
   },
   "veg": "Statt Schinken vegetarischen Aufschnitt oder 80 g getrocknete Tomaten nehmen.",
   "bild": "golden savory cottage cheese scones with diced ham, sharp cheddar and chives, one broken open, on a wire rack",
-  "fragen": [
-   "Auf dem Screenshot steht nur die Zutatenliste. Ich habe Scones (220 °C, 18–20 Min.) angenommen. Waren es im Video vielleicht Brötchen oder Muffins?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -1447,16 +1433,16 @@
     }
    },
    {
-    "a": 30,
+    "a": 40,
     "u": "g",
-    "i": "zwiebel",
-    "n": "Zwiebel"
+    "i": "rote_zwiebel",
+    "n": "rote Zwiebel, in Ringen"
    },
    {
-    "a": 50,
+    "a": 75,
     "u": "g",
     "i": "paprika",
-    "n": "Paprika"
+    "n": "Paprika, in Streifen"
    },
    {
     "a": 10,
@@ -1469,10 +1455,10 @@
    "Ofen auf 220 °C vorheizen, ein Blech mit Backpapier auslegen.",
    "Mehl, Backpulver, Joghurt, Kräuter, Knoblauchpulver und Salz zu einem glatten Teig verkneten (bei Bedarf etwas Mehl zugeben).",
    "Teig auf dem Backpapier rund ausrollen. Den Käse für den Rand ringsum auf den äußeren Rand legen, den Teigrand darüberklappen und andrücken.",
-   "Mit Hähnchen, Zwiebel- und Paprikastreifen belegen und mit dem restlichen Käse bestreuen.",
+   "Ohne Tomatensoße direkt mit Hähnchen, Zwiebelringen und Paprikastreifen belegen und mit dem restlichen Käse bestreuen.",
    "12–15 Min. backen, bis der Rand goldbraun ist."
   ],
-  "schritteStatus": "ergänzt",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Ofen auf 220 °C vorheizen.",
    "Mehl, Backpulver, Joghurt, Kräuter, Knoblauchpulver und Salz in den Mixtopf, 1 Min./Teig-Modus kneten.",
@@ -1490,9 +1476,7 @@
   },
   "veg": "Hähnchen durch Räuchertofu oder Champignons ersetzen.",
   "bild": "a homemade thin pizza with a stuffed cheesy crust, topped with chicken, red onion and peppers, on a wooden pizza board",
-  "fragen": [
-   "Keine Zubereitung auf dem Screenshot. Gehört eine Tomatensoße auf die Pizza? Und wie viel Zwiebel/Paprika (ich habe 30 g und 50 g angenommen)?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {
@@ -1577,7 +1561,7 @@
    "Im Airfryer bei 180 °C ca. 5 Min. backen, bis der Käse goldbraun ist.",
    "Mit Tortilla-Chips oder Gemüsesticks servieren."
   ],
-  "schritteStatus": "original",
+  "schritteStatus": "bestätigt",
   "tm": [
    "Hüttenkäse, Olivenöl, Knoblauch- und Zwiebelpulver, Salz und Pfeffer in den Mixtopf, 20 Sek./Stufe 6 pürieren.",
    "Spinat (und Paprika) zugeben, 15 Sek./Linkslauf/Stufe 3 vermischen.",
@@ -1597,9 +1581,7 @@
   },
   "veg": null,
   "bild": "a bubbling creamy spinach dip with a golden cheese crust in a small white ramekin, tortilla chips and vegetable sticks around it",
-  "fragen": [
-   "Die Temperatur für den Airfryer fehlt. Sind 180 °C für dich okay?"
-  ],
+  "fragen": [],
   "bildDatei": null
  },
  {

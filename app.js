@@ -230,7 +230,7 @@ function viewDetail(id) {
   const mengenfähig = r.zutaten.map((l, i) => ({ l, i })).filter(({ l }) => l.a != null && ['g', 'ml', 'Stk'].includes(l.u));
   const portTxt = Number.isInteger(st.port) ? st.port : dez(st.port);
   const schritte = st.tm ? r.tm : r.schritte;
-  const statusBadge = r.schritteStatus === 'original' ? '' : `<span class="badge warn" title="Nicht im Original enthalten">${r.schritteStatus === 'ergänzt' ? 'Zubereitung ergänzt' : 'teilweise ergänzt'}</span>`;
+  const statusBadge = ['original', 'bestätigt'].includes(r.schritteStatus) ? '' : `<span class="badge warn" title="Nicht im Original enthalten">${r.schritteStatus === 'ergänzt' ? 'Zubereitung ergänzt' : 'teilweise ergänzt'}</span>`;
   const orig = r.naehrOriginal ? `<p class="small" style="margin:10px 0 0">Laut Original: ${[r.naehrOriginal.kcal && r.naehrOriginal.kcal + ' kcal', r.naehrOriginal.p && r.naehrOriginal.p + ' g Protein', r.naehrOriginal.c != null && r.naehrOriginal.c + ' g KH', r.naehrOriginal.f != null && r.naehrOriginal.f + ' g Fett'].filter(Boolean).join(' · ')}</p>` : '';
 
   app.innerHTML = `
