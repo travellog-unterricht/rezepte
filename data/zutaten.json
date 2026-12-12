@@ -1,0 +1,867 @@
+{
+"ei": {
+"n": "Eier",
+"kcal": 145,
+"p": 12.6,
+"c": 0.7,
+"f": 10,
+"a": "Kühlregal",
+"pc": 60
+},
+"eiklar": {
+"n": "Eiklar",
+"kcal": 48,
+"p": 10.9,
+"c": 0.7,
+"f": 0.2,
+"a": "Kühlregal",
+"d": 1.03
+},
+"huettenkaese": {
+"n": "Hüttenkäse",
+"kcal": 100,
+"p": 12.3,
+"c": 2.6,
+"f": 4.3,
+"a": "Kühlregal",
+"el": 25
+},
+"huettenkaese_mager": {
+"n": "Hüttenkäse (Magerstufe)",
+"kcal": 70,
+"p": 12,
+"c": 3,
+"f": 0.8,
+"a": "Kühlregal",
+"el": 25
+},
+"gr_joghurt_0": {
+"n": "Griechischer Joghurt 0 %",
+"kcal": 57,
+"p": 10,
+"c": 3.8,
+"f": 0.2,
+"a": "Kühlregal"
+},
+"gr_joghurt": {
+"n": "Griechischer Joghurt (2 %)",
+"kcal": 73,
+"p": 9.9,
+"c": 3.9,
+"f": 2,
+"a": "Kühlregal"
+},
+"mozzarella": {
+"n": "Mozzarella",
+"kcal": 250,
+"p": 18,
+"c": 1,
+"f": 19,
+"a": "Kühlregal"
+},
+"mozzarella_light": {
+"n": "Mozzarella light",
+"kcal": 160,
+"p": 19,
+"c": 1,
+"f": 9,
+"a": "Kühlregal"
+},
+"parmesan": {
+"n": "Parmesan",
+"kcal": 392,
+"p": 35,
+"c": 0,
+"f": 28,
+"a": "Kühlregal",
+"el": 6
+},
+"cheddar": {
+"n": "Cheddar",
+"kcal": 400,
+"p": 25,
+"c": 1.3,
+"f": 33,
+"a": "Kühlregal",
+"el": 7
+},
+"cheddar_light": {
+"n": "Cheddar light",
+"kcal": 290,
+"p": 30,
+"c": 1,
+"f": 18,
+"a": "Kühlregal"
+},
+"kaese_light": {
+"n": "Light-Reibekäse",
+"kcal": 280,
+"p": 30,
+"c": 0,
+"f": 17,
+"a": "Kühlregal"
+},
+"reibekaese": {
+"n": "Reibekäse",
+"kcal": 380,
+"p": 25,
+"c": 1,
+"f": 30,
+"a": "Kühlregal",
+"el": 7
+},
+"saure_sahne": {
+"n": "Saure Sahne",
+"kcal": 120,
+"p": 3,
+"c": 4,
+"f": 10,
+"a": "Kühlregal",
+"el": 15
+},
+"butter": {
+"n": "Butter",
+"kcal": 740,
+"p": 0.7,
+"c": 0.6,
+"f": 82,
+"a": "Kühlregal",
+"el": 13,
+"tl": 5
+},
+"milch": {
+"n": "Milch (3,5 %)",
+"kcal": 64,
+"p": 3.3,
+"c": 4.8,
+"f": 3.5,
+"a": "Kühlregal",
+"d": 1.03,
+"el": 15,
+"tl": 5
+},
+"milch_fettarm": {
+"n": "Milch (1,5 %)",
+"kcal": 47,
+"p": 3.4,
+"c": 4.8,
+"f": 1.5,
+"a": "Kühlregal",
+"d": 1.03,
+"el": 15,
+"tl": 5
+},
+"sojadrink": {
+"n": "Sojadrink",
+"kcal": 40,
+"p": 3.3,
+"c": 2.5,
+"f": 1.8,
+"a": "Kühlregal",
+"d": 1.03
+},
+"tofu": {
+"n": "Tofu (fest)",
+"kcal": 120,
+"p": 13,
+"c": 2,
+"f": 7,
+"a": "Kühlregal"
+},
+"tofu_geraeuchert": {
+"n": "Räuchertofu",
+"kcal": 150,
+"p": 16,
+"c": 2,
+"f": 9,
+"a": "Kühlregal"
+},
+"nacho_kaese": {
+"n": "Nacho-Käsesoße",
+"kcal": 180,
+"p": 4,
+"c": 8,
+"f": 14,
+"a": "Gewürze, Öle & Soßen"
+},
+"parmaschinken": {
+"n": "Parmaschinken",
+"kcal": 268,
+"p": 25.5,
+"c": 0,
+"f": 18.6,
+"a": "Fleisch & Fisch"
+},
+"kochschinken": {
+"n": "Kochschinken",
+"kcal": 110,
+"p": 19,
+"c": 1,
+"f": 3.5,
+"a": "Fleisch & Fisch"
+},
+"veg_schinken": {
+"n": "Vegetarischer Aufschnitt",
+"kcal": 190,
+"p": 18,
+"c": 4,
+"f": 11,
+"a": "Kühlregal"
+},
+"rinderhack": {
+"n": "Rinderhack (mager)",
+"kcal": 170,
+"p": 20,
+"c": 0,
+"f": 10,
+"a": "Fleisch & Fisch"
+},
+"sojahack": {
+"n": "Sojahack (gekühlt)",
+"kcal": 190,
+"p": 18,
+"c": 6,
+"f": 10,
+"a": "Kühlregal"
+},
+"haehnchen_gegart": {
+"n": "Hähnchenbrust (gegart)",
+"kcal": 165,
+"p": 31,
+"c": 0,
+"f": 3.6,
+"a": "Fleisch & Fisch"
+},
+"haehnchen_roh": {
+"n": "Hähnchenbrustfilet",
+"kcal": 110,
+"p": 23,
+"c": 0,
+"f": 1.5,
+"a": "Fleisch & Fisch"
+},
+"garnelen": {
+"n": "Riesengarnelen (TK)",
+"kcal": 70,
+"p": 16,
+"c": 0,
+"f": 1,
+"a": "Tiefkühl"
+},
+"kichererbsen": {
+"n": "Kichererbsen (abgetropft)",
+"kcal": 120,
+"p": 7,
+"c": 16,
+"f": 2.5,
+"a": "Trockenware & Backen"
+},
+"edamame": {
+"n": "Edamame (TK)",
+"kcal": 125,
+"p": 11,
+"c": 7,
+"f": 5,
+"a": "Tiefkühl"
+},
+"paprika": {
+"n": "Paprika",
+"kcal": 30,
+"p": 1,
+"c": 6,
+"f": 0.3,
+"a": "Obst & Gemüse",
+"pc": 150
+},
+"spinat": {
+"n": "Babyspinat",
+"kcal": 23,
+"p": 2.9,
+"c": 1.6,
+"f": 0.4,
+"a": "Obst & Gemüse"
+},
+"spinat_tk": {
+"n": "Blattspinat gehackt (TK)",
+"kcal": 25,
+"p": 3,
+"c": 1.5,
+"f": 0.4,
+"a": "Tiefkühl"
+},
+"brokkoli": {
+"n": "Brokkoli",
+"kcal": 34,
+"p": 2.8,
+"c": 4,
+"f": 0.4,
+"a": "Obst & Gemüse",
+"pc": 500
+},
+"blumenkohl": {
+"n": "Blumenkohl",
+"kcal": 25,
+"p": 1.9,
+"c": 3,
+"f": 0.3,
+"a": "Obst & Gemüse",
+"pc": 600
+},
+"blumenkohlreis": {
+"n": "Blumenkohlreis",
+"kcal": 25,
+"p": 1.9,
+"c": 3,
+"f": 0.3,
+"a": "Tiefkühl"
+},
+"gemuese_mix": {
+"n": "Gemüsemischung (TK)",
+"kcal": 45,
+"p": 2.5,
+"c": 7,
+"f": 0.4,
+"a": "Tiefkühl"
+},
+"eisbergsalat": {
+"n": "Eisbergsalat",
+"kcal": 13,
+"p": 1,
+"c": 2,
+"f": 0.2,
+"a": "Obst & Gemüse",
+"pc": 600
+},
+"tomate": {
+"n": "Tomaten",
+"kcal": 18,
+"p": 1,
+"c": 3,
+"f": 0.2,
+"a": "Obst & Gemüse",
+"pc": 120,
+"el": 15
+},
+"kirschtomaten": {
+"n": "Kirschtomaten",
+"kcal": 18,
+"p": 1,
+"c": 3,
+"f": 0.2,
+"a": "Obst & Gemüse"
+},
+"zucchini": {
+"n": "Zucchini",
+"kcal": 17,
+"p": 1.2,
+"c": 3,
+"f": 0.3,
+"a": "Obst & Gemüse"
+},
+"gurke": {
+"n": "Salatgurke",
+"kcal": 15,
+"p": 0.6,
+"c": 3,
+"f": 0.1,
+"a": "Obst & Gemüse"
+},
+"staudensellerie": {
+"n": "Staudensellerie",
+"kcal": 16,
+"p": 0.7,
+"c": 2.2,
+"f": 0.2,
+"a": "Obst & Gemüse"
+},
+"karotte": {
+"n": "Karotten",
+"kcal": 41,
+"p": 0.9,
+"c": 7.6,
+"f": 0.2,
+"a": "Obst & Gemüse",
+"pc": 100
+},
+"rote_zwiebel": {
+"n": "Rote Zwiebeln",
+"kcal": 40,
+"p": 1.2,
+"c": 8,
+"f": 0.1,
+"a": "Obst & Gemüse",
+"pc": 100
+},
+"zwiebel": {
+"n": "Zwiebeln",
+"kcal": 40,
+"p": 1.2,
+"c": 8,
+"f": 0.1,
+"a": "Obst & Gemüse",
+"pc": 100
+},
+"fruehlingszwiebel": {
+"n": "Frühlingszwiebeln / Schnittlauch",
+"kcal": 32,
+"p": 1.8,
+"c": 6,
+"f": 0.2,
+"a": "Obst & Gemüse"
+},
+"schnittlauch": {
+"n": "Schnittlauch",
+"kcal": 30,
+"p": 3,
+"c": 4,
+"f": 0.7,
+"a": "Obst & Gemüse",
+"el": 3
+},
+"petersilie": {
+"n": "Petersilie",
+"kcal": 36,
+"p": 3,
+"c": 6,
+"f": 0.8,
+"a": "Obst & Gemüse",
+"el": 4
+},
+"zitrone": {
+"n": "Zitronen",
+"kcal": 25,
+"p": 0.4,
+"c": 7,
+"f": 0.2,
+"a": "Obst & Gemüse",
+"pc": 40
+},
+"zitronensaft": {
+"n": "Zitronensaft",
+"kcal": 25,
+"p": 0.4,
+"c": 7,
+"f": 0.2,
+"a": "Obst & Gemüse",
+"d": 1,
+"el": 15,
+"tl": 5
+},
+"banane": {
+"n": "Bananen",
+"kcal": 90,
+"p": 1.1,
+"c": 20,
+"f": 0.3,
+"a": "Obst & Gemüse",
+"pc": 120
+},
+"beeren": {
+"n": "Obst oder Beeren",
+"kcal": 45,
+"p": 0.8,
+"c": 9,
+"f": 0.4,
+"a": "Obst & Gemüse"
+},
+"suesskartoffel_gegart": {
+"n": "Süßkartoffel (gegart)",
+"kcal": 90,
+"p": 2,
+"c": 20,
+"f": 0.1,
+"a": "Obst & Gemüse"
+},
+"mehl": {
+"n": "Weizenmehl Type 405",
+"kcal": 340,
+"p": 10,
+"c": 71,
+"f": 1,
+"a": "Trockenware & Backen",
+"el": 10
+},
+"mehl_550": {
+"n": "Weizenmehl Type 550",
+"kcal": 345,
+"p": 11.5,
+"c": 70,
+"f": 1.3,
+"a": "Trockenware & Backen"
+},
+"vollkornmehl": {
+"n": "Weizenvollkornmehl",
+"kcal": 330,
+"p": 12,
+"c": 60,
+"f": 2.4,
+"a": "Trockenware & Backen"
+},
+"mandelmehl": {
+"n": "Gemahlene Mandeln, blanchiert",
+"kcal": 590,
+"p": 21,
+"c": 10,
+"f": 50,
+"a": "Trockenware & Backen"
+},
+"haferflocken": {
+"n": "Haferflocken",
+"kcal": 370,
+"p": 13.5,
+"c": 58.7,
+"f": 7,
+"a": "Trockenware & Backen"
+},
+"backpulver": {
+"n": "Backpulver",
+"kcal": 100,
+"p": 0,
+"c": 25,
+"f": 0,
+"a": "Trockenware & Backen",
+"tl": 4,
+"el": 12
+},
+"natron": {
+"n": "Natron",
+"kcal": 0,
+"p": 0,
+"c": 0,
+"f": 0,
+"a": "Trockenware & Backen",
+"tl": 4
+},
+"whey": {
+"n": "Whey-Proteinpulver (Vanille)",
+"kcal": 380,
+"p": 78,
+"c": 7,
+"f": 5,
+"a": "Trockenware & Backen",
+"el": 8
+},
+"kakao": {
+"n": "Backkakao (entölt)",
+"kcal": 360,
+"p": 20,
+"c": 11,
+"f": 11,
+"a": "Trockenware & Backen",
+"el": 5,
+"tl": 2
+},
+"schokodrops": {
+"n": "Zartbitter-Schokodrops",
+"kcal": 500,
+"p": 5,
+"c": 58,
+"f": 28,
+"a": "Trockenware & Backen",
+"el": 12
+},
+"kuerbiskerne": {
+"n": "Kürbiskerne",
+"kcal": 575,
+"p": 30,
+"c": 10,
+"f": 49,
+"a": "Trockenware & Backen",
+"el": 10
+},
+"mandelmus": {
+"n": "Mandelmus",
+"kcal": 610,
+"p": 21,
+"c": 7,
+"f": 55,
+"a": "Trockenware & Backen",
+"el": 16
+},
+"reis_gekocht": {
+"n": "Jasminreis (gekocht)",
+"kcal": 130,
+"p": 2.7,
+"c": 28,
+"f": 0.3,
+"a": "Trockenware & Backen"
+},
+"tortilla": {
+"n": "Weizentortillas (25 cm)",
+"kcal": 300,
+"p": 8,
+"c": 50,
+"f": 7.5,
+"a": "Trockenware & Backen",
+"pc": 65
+},
+"tostada": {
+"n": "Tostadas (knusprige Maistortillas)",
+"kcal": 480,
+"p": 6,
+"c": 64,
+"f": 22,
+"a": "Trockenware & Backen",
+"pc": 12
+},
+"zucker": {
+"n": "Zucker",
+"kcal": 400,
+"p": 0,
+"c": 100,
+"f": 0,
+"a": "Trockenware & Backen",
+"tl": 4,
+"el": 12
+},
+"honig": {
+"n": "Honig",
+"kcal": 305,
+"p": 0.3,
+"c": 76,
+"f": 0,
+"a": "Trockenware & Backen",
+"d": 1.4,
+"el": 21,
+"tl": 7
+},
+"ahornsirup": {
+"n": "Ahornsirup",
+"kcal": 260,
+"p": 0,
+"c": 67,
+"f": 0,
+"a": "Trockenware & Backen",
+"d": 1.32,
+"el": 20,
+"tl": 7
+},
+"vanille": {
+"n": "Vanilleextrakt",
+"kcal": 290,
+"p": 0,
+"c": 13,
+"f": 0,
+"a": "Trockenware & Backen",
+"tl": 4
+},
+"kokosoel": {
+"n": "Kokosöl",
+"kcal": 860,
+"p": 0,
+"c": 0,
+"f": 99,
+"a": "Gewürze, Öle & Soßen",
+"tl": 4.5,
+"el": 13
+},
+"olivenoel": {
+"n": "Olivenöl",
+"kcal": 884,
+"p": 0,
+"c": 0,
+"f": 100,
+"a": "Gewürze, Öle & Soßen",
+"d": 0.91,
+"el": 13.6,
+"tl": 4.5
+},
+"mayonnaise": {
+"n": "Mayonnaise",
+"kcal": 680,
+"p": 1,
+"c": 1.5,
+"f": 75,
+"a": "Gewürze, Öle & Soßen",
+"el": 15
+},
+"bbq": {
+"n": "Barbecue-Soße (Tomatenbasis)",
+"kcal": 150,
+"p": 1,
+"c": 35,
+"f": 0.3,
+"a": "Gewürze, Öle & Soßen",
+"el": 18
+},
+"senf": {
+"n": "Amerikanischer Senf (gelb)",
+"kcal": 66,
+"p": 4,
+"c": 5,
+"f": 3.5,
+"a": "Gewürze, Öle & Soßen",
+"el": 15,
+"tl": 5
+},
+"dijon": {
+"n": "Dijonsenf",
+"kcal": 150,
+"p": 7,
+"c": 4,
+"f": 11,
+"a": "Gewürze, Öle & Soßen",
+"el": 15,
+"tl": 5
+},
+"relish": {
+"n": "Süßes Gurkenrelish",
+"kcal": 130,
+"p": 0.5,
+"c": 33,
+"f": 0.3,
+"a": "Gewürze, Öle & Soßen",
+"el": 15
+},
+"essig": {
+"n": "Weißweinessig",
+"kcal": 20,
+"p": 0,
+"c": 1,
+"f": 0,
+"a": "Gewürze, Öle & Soßen",
+"d": 1,
+"tl": 5,
+"el": 15
+},
+"balsamico": {
+"n": "Aceto balsamico",
+"kcal": 88,
+"p": 0.5,
+"c": 17,
+"f": 0,
+"a": "Gewürze, Öle & Soßen",
+"d": 1.06,
+"el": 16
+},
+"sojasosse": {
+"n": "Sojasoße",
+"kcal": 60,
+"p": 8,
+"c": 5,
+"f": 0,
+"a": "Gewürze, Öle & Soßen",
+"d": 1.15,
+"tl": 6,
+"el": 17
+},
+"sriracha": {
+"n": "Scharfe Soße (Sriracha)",
+"kcal": 100,
+"p": 2,
+"c": 20,
+"f": 1,
+"a": "Gewürze, Öle & Soßen",
+"tl": 6
+},
+"taco": {
+"n": "Taco-Gewürz",
+"kcal": 300,
+"p": 6,
+"c": 55,
+"f": 6,
+"a": "Gewürze, Öle & Soßen",
+"el": 8,
+"tl": 3
+},
+"huehnerbruehe": {
+"n": "Hühnerbrühe",
+"kcal": 5,
+"p": 0.5,
+"c": 0.3,
+"f": 0.2,
+"a": "Gewürze, Öle & Soßen",
+"d": 1
+},
+"gemuesebruehe": {
+"n": "Gemüsebrühe",
+"kcal": 5,
+"p": 0.3,
+"c": 0.6,
+"f": 0.1,
+"a": "Gewürze, Öle & Soßen",
+"d": 1
+},
+"wasser": {
+"n": "Wasser",
+"kcal": 0,
+"p": 0,
+"c": 0,
+"f": 0,
+"a": "Sonstiges",
+"d": 1
+},
+"salz": {
+"n": "Salz",
+"kcal": 0,
+"p": 0,
+"c": 0,
+"f": 0,
+"a": "Gewürze, Öle & Soßen",
+"tl": 6
+},
+"pfeffer": {
+"n": "Pfeffer",
+"kcal": 250,
+"p": 10,
+"c": 40,
+"f": 3,
+"a": "Gewürze, Öle & Soßen",
+"tl": 2.5
+},
+"gewuerz": {
+"n": "Gewürz",
+"kcal": 300,
+"p": 12,
+"c": 50,
+"f": 5,
+"a": "Gewürze, Öle & Soßen",
+"tl": 2.5,
+"el": 7
+},
+"paprikapulver": {
+"n": "Paprikapulver (edelsüß)",
+"kcal": 300,
+"p": 14,
+"c": 54,
+"f": 13,
+"a": "Gewürze, Öle & Soßen",
+"tl": 2.5
+},
+"knoblauchpulver": {
+"n": "Knoblauchpulver",
+"kcal": 330,
+"p": 17,
+"c": 73,
+"f": 0.7,
+"a": "Gewürze, Öle & Soßen",
+"tl": 3
+},
+"zwiebelpulver": {
+"n": "Zwiebelpulver",
+"kcal": 340,
+"p": 10,
+"c": 79,
+"f": 1,
+"a": "Gewürze, Öle & Soßen",
+"tl": 2.5
+},
+"oregano": {
+"n": "Oregano (getrocknet)",
+"kcal": 265,
+"p": 9,
+"c": 69,
+"f": 4,
+"a": "Gewürze, Öle & Soßen",
+"tl": 1
+},
+"kraeuter": {
+"n": "Kräuter (getrocknet)",
+"kcal": 265,
+"p": 9,
+"c": 50,
+"f": 4,
+"a": "Gewürze, Öle & Soßen",
+"tl": 1
+}
+}

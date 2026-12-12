@@ -1,0 +1,1918 @@
+[
+ {
+  "id": "chicken-dip-sosse",
+  "titel": "Honig-Senf-BBQ-Dip (Chick-fil-A-Art)",
+  "kat": "Soßen & Dips",
+  "tags": [
+   "Schnell",
+   "Vegetarisch"
+  ],
+  "portionen": 4,
+  "portionText": "ca. 180 ml, 4–6 Portionen",
+  "zeit": {
+   "vor": 5,
+   "gesamt": 35
+  },
+  "quelle": "Rezeptseite (Screenshot), „Chick-Fil-A Sauce Recipe“",
+  "zutaten": [
+   {
+    "a": 0.5,
+    "u": "Stk",
+    "i": "zitrone",
+    "n": "Zitrone",
+    "np": "Zitronen",
+    "x": "nur der Saft",
+    "r": "halb"
+   },
+   {
+    "a": 110,
+    "u": "g",
+    "i": "mayonnaise",
+    "n": "Mayonnaise"
+   },
+   {
+    "a": 2.33,
+    "u": "EL",
+    "i": "honig",
+    "n": "Honig",
+    "x": "2 EL + 1 TL"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "bbq",
+    "n": "Barbecue-Soße auf Tomatenbasis",
+    "x": "z. B. Sweet Baby Ray’s"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "senf",
+    "n": "milder gelber Senf (amerikanischer Senf)"
+   }
+  ],
+  "schritte": [
+   "Die halbe Zitrone auspressen.",
+   "Mayonnaise, Honig, Barbecue-Soße, Senf und 1–2 TL Zitronensaft glatt verrühren. Abschmecken und nach Wunsch mehr Zitronensaft zugeben.",
+   "Abgedeckt mindestens 30 Min. kalt stellen, damit sich die Aromen verbinden. Hält sich im Kühlschrank ca. 1 Woche."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Zitrone auspressen (Saft beiseitestellen).",
+   "Mayonnaise, Honig, Barbecue-Soße, Senf und 1–2 TL Zitronensaft in den Mixtopf geben, 10 Sek./Stufe 3 verrühren.",
+   "Mit dem Spatel nach unten schieben, abschmecken, nochmals 5 Sek./Stufe 3. Umfüllen und 30 Min. kalt stellen."
+  ],
+  "veg": null,
+  "bild": "a small bowl of creamy golden honey mustard barbecue dipping sauce with crispy chicken strips beside it",
+  "fragen": [
+   "Auf dem Screenshot steht keine Zubereitung. Passt mein Vorschlag (alles verrühren, 30 Min. kalt stellen)?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "crunchwrap",
+  "titel": "Crunchwrap mit Hackfleisch & Käsesoße",
+  "kat": "Hauptgerichte",
+  "tags": [],
+  "portionen": 4,
+  "portionText": "4 Crunchwraps",
+  "zeit": {
+   "vor": 15,
+   "gesamt": 35
+  },
+  "quelle": "Rezeptseite (Screenshot), „Crunchwraps“",
+  "zutaten": [
+   {
+    "a": 0.25,
+    "u": "Stk",
+    "i": "eisbergsalat",
+    "n": "Eisbergsalat",
+    "np": "Eisbergsalat",
+    "x": "ca. 150 g, in feinen Streifen",
+    "r": "viertel"
+   },
+   {
+    "a": 1,
+    "u": "Stk",
+    "i": "tomate",
+    "n": "Tomate",
+    "np": "Tomaten",
+    "x": "mittelgroß, gewürfelt",
+    "r": "halb"
+   },
+   {
+    "a": 450,
+    "u": "g",
+    "i": "rinderhack",
+    "n": "mageres Rinderhack",
+    "veg": {
+     "i": "sojahack",
+     "n": "Sojahack"
+    }
+   },
+   {
+    "a": 5,
+    "u": "Stk",
+    "i": "tortilla",
+    "n": "große Weizentortilla (25 cm)",
+    "np": "große Weizentortillas (25 cm)",
+    "r": "ganz"
+   },
+   {
+    "a": 4,
+    "u": "Stk",
+    "i": "tostada",
+    "n": "Tostada (knusprige Maistortilla, 13 cm)",
+    "np": "Tostadas (knusprige Maistortillas, 13 cm)",
+    "x": "Ersatz: eine Handvoll Tortilla-Chips pro Wrap",
+    "r": "ganz"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "taco",
+    "n": "Taco-Gewürz"
+   },
+   {
+    "a": 120,
+    "u": "ml",
+    "i": "wasser",
+    "n": "Wasser"
+   },
+   {
+    "a": 250,
+    "u": "g",
+    "i": "nacho_kaese",
+    "n": "Nacho-Käsesoße oder Queso-Dip"
+   },
+   {
+    "a": 60,
+    "u": "g",
+    "i": "saure_sahne",
+    "n": "saure Sahne",
+    "x": "gern fettreduziert"
+   }
+  ],
+  "schritte": [
+   "Salat in feine Streifen schneiden, Tomate würfeln.",
+   "Hackfleisch in einer großen Pfanne ohne Fett krümelig braten (ca. 6–8 Min.). Taco-Gewürz und Wasser einrühren und 3–4 Min. köcheln, bis die Flüssigkeit fast verdampft ist.",
+   "Eine Tortilla in 4 Stücke schneiden (zum Abdecken). Die übrigen 4 Tortillas kurz in der Mikrowelle erwärmen, damit sie biegsam sind.",
+   "In die Mitte jeder Tortilla je ¼ der Käsesoße und des Hackfleischs geben, eine Tostada darauflegen, saure Sahne, Salat und Tomate darauf verteilen und mit einem Tortilla-Stück abdecken.",
+   "Den Rand der Tortilla rundherum in Falten über die Füllung klappen, sodass ein Päckchen entsteht.",
+   "Mit der Faltseite nach unten in einer Pfanne bei mittlerer Hitze ohne Fett 2–3 Min. pro Seite goldbraun braten. Halbieren und sofort servieren."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Eisbergsalat in Stücken in den Mixtopf, 3 Sek./Stufe 4 zerkleinern, umfüllen. Tomate halbiert in den Mixtopf, 2 Sek./Stufe 4, umfüllen.",
+   "Hackfleisch in den Mixtopf, im Modus „Anbraten“ 8 Min./160 °C ohne Messbecher anbraten.",
+   "Taco-Gewürz und Wasser zugeben, 5 Min./100 °C/Linkslauf/Stufe 1 ohne Messbecher (Gareinsatz als Spritzschutz auf den Deckel) köcheln.",
+   "Wraps wie in der normalen Anleitung (Schritte 3–6) füllen, falten und in der Pfanne braten."
+  ],
+  "veg": "Statt Rinderhack Sojahack verwenden (gleiche Menge) oder 2 Dosen Kidneybohnen, abgespült und grob zerdrückt.",
+  "bild": "two halved crunchwraps showing layers of seasoned ground beef, nacho cheese, crispy tostada, lettuce and tomato, golden grilled hexagon-shaped tortilla",
+  "fragen": [
+   "Auch hier fehlt die Zubereitung auf dem Screenshot. Ist die klassische Variante (in der Pfanne braten) für dich okay?",
+   "Tostadas gibt es in Deutschland selten. Passt Tortilla-Chips als Ersatz?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "big-mac-sosse",
+  "titel": "Burgersoße (Big-Mac-Art)",
+  "kat": "Soßen & Dips",
+  "tags": [
+   "Schnell",
+   "Vegetarisch"
+  ],
+  "portionen": 4,
+  "portionText": "ca. 240 ml",
+  "zeit": {
+   "vor": 5,
+   "gesamt": 35
+  },
+  "quelle": "Rezeptseite (Screenshot), „Copycat McDonald’s Big Mac Sauce“",
+  "zutaten": [
+   {
+    "a": 165,
+    "u": "g",
+    "i": "mayonnaise",
+    "n": "Mayonnaise"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "senf",
+    "n": "milder gelber Senf"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "relish",
+    "n": "süßes Gurkenrelish",
+    "x": "Ersatz: fein gehackte Gewürzgurken + 1 Prise Zucker"
+   },
+   {
+    "a": 2,
+    "u": "TL",
+    "i": "zucker",
+    "n": "Zucker"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "essig",
+    "n": "Weißweinessig"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "paprikapulver",
+    "n": "Paprikapulver edelsüß"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "knoblauchpulver",
+    "n": "Knoblauchpulver"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "zwiebelpulver",
+    "n": "Zwiebelpulver"
+   }
+  ],
+  "schritte": [
+   "Alle Zutaten in einer Schüssel glatt verrühren.",
+   "Abgedeckt mindestens 30 Min. (besser über Nacht) kalt stellen. Hält sich im Kühlschrank ca. 1 Woche."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Alle Zutaten in den Mixtopf geben, 15 Sek./Stufe 3 verrühren.",
+   "Umfüllen und mindestens 30 Min. kalt stellen."
+  ],
+  "veg": null,
+  "bild": "a small glass jar of creamy pink burger sauce with visible pickle relish, a spoon, and a cheeseburger blurred in the background",
+  "fragen": [
+   "Keine Zubereitung auf dem Screenshot: Passt „alles verrühren und kalt stellen“?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "brokkoli-brot",
+  "titel": "Brokkoli-Brot",
+  "kat": "Brot & Gebäck",
+  "tags": [
+   "Vegetarisch",
+   "Meal Prep"
+  ],
+  "portionen": 4,
+  "portionText": "1 kleine Kastenform (ca. 8 Scheiben)",
+  "zeit": {
+   "vor": 10,
+   "gesamt": 45
+  },
+  "quelle": "@gqjordannutrition (Instagram), Rezept von @melodiktadlar",
+  "zutaten": [
+   {
+    "a": 250,
+    "u": "g",
+    "i": "brokkoli",
+    "n": "Brokkoli",
+    "x": "1 kleiner Kopf, nur Röschen"
+   },
+   {
+    "a": 3,
+    "u": "Stk",
+    "i": "ei",
+    "n": "Ei",
+    "np": "Eier",
+    "r": "ganz"
+   },
+   {
+    "a": 90,
+    "u": "g",
+    "i": "vollkornmehl",
+    "n": "Weizenvollkornmehl",
+    "x": "langsam zugeben, Menge kann variieren"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "backpulver",
+    "n": "Backpulver"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "pfeffer",
+    "n": "schwarzer Pfeffer",
+    "x": "nach Geschmack"
+   },
+   {
+    "a": 15,
+    "u": "g",
+    "i": "kuerbiskerne",
+    "n": "Kürbiskerne",
+    "x": "zum Bestreuen"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Kastenform mit Backpapier auslegen.",
+   "Brokkoliröschen in der Küchenmaschine fein zerkleinern oder fein reiben.",
+   "Eier, Mehl, Backpulver, Salz und Pfeffer zugeben und vermischen. Das Mehl nach und nach zugeben: Die Menge hängt von der Größe des Brokkolis und der Eier ab.",
+   "Masse in die Form füllen, mit Kürbiskernen bestreuen.",
+   "Im vorgeheizten Ofen 30–35 Min. backen (Stäbchenprobe). Tipp der Erstellerin: Die Form war etwas zu groß, lieber eine kleine Form nehmen oder mehr Teig machen.",
+   "Dazu passt Hüttenkäse."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Ofen auf 180 °C vorheizen, kleine Kastenform mit Backpapier auslegen.",
+   "Brokkoliröschen in den Mixtopf geben, 5 Sek./Stufe 5 zerkleinern.",
+   "Eier, Mehl, Backpulver, Salz und Pfeffer zugeben, 20 Sek./Stufe 4 vermischen.",
+   "In die Form füllen, mit Kürbiskernen bestreuen und 30–35 Min. backen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 180,
+   "min": [
+    30,
+    35
+   ],
+   "form": {
+    "typ": "kasten",
+    "l": 20
+   }
+  },
+  "veg": null,
+  "bild": "a sliced savory green broccoli loaf topped with pumpkin seeds on parchment paper, a bowl of cottage cheese beside it",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "protein-frittata",
+  "titel": "Einfache High-Protein-Frittata",
+  "kat": "Hauptgerichte",
+  "tags": [
+   "High Protein",
+   "Meal Prep"
+  ],
+  "portionen": 4,
+  "zeit": {
+   "vor": 10,
+   "gesamt": 30
+  },
+  "quelle": "@adamhoad_coaching (Instagram)",
+  "zutaten": [
+   {
+    "a": 4,
+    "u": "Stk",
+    "i": "ei",
+    "n": "Ei",
+    "np": "Eier",
+    "r": "ganz"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "huettenkaese_mager",
+    "n": "Hüttenkäse (Magerstufe)"
+   },
+   {
+    "a": 40,
+    "u": "g",
+    "i": "parmaschinken",
+    "n": "Parmaschinken",
+    "veg": {
+     "i": "tofu_geraeuchert",
+     "n": "Räuchertofu, fein gewürfelt"
+    }
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "mozzarella",
+    "n": "Mozzarella"
+   },
+   {
+    "a": 20,
+    "u": "g",
+    "i": "parmesan",
+    "n": "Parmesan",
+    "veg": {
+     "n": "vegetarischer Hartkäse"
+    }
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "paprika",
+    "n": "Paprika"
+   },
+   {
+    "a": 50,
+    "u": "g",
+    "i": "spinat",
+    "n": "Babyspinat"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "nach Geschmack"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 180 °C vorheizen.",
+   "Paprika würfeln, Schinken in Streifen schneiden.",
+   "Alle Zutaten außer Mozzarella und Parmesan in einer Schüssel vermischen.",
+   "Masse in eine Auflaufform gießen, mit Mozzarella und Parmesan belegen.",
+   "Im vorgeheizten Ofen 20 Min. backen."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Ofen auf 180 °C vorheizen.",
+   "Parmesan in den Mixtopf, 10 Sek./Stufe 10 reiben, umfüllen.",
+   "Paprika in Stücken in den Mixtopf, 3 Sek./Stufe 4 zerkleinern.",
+   "Eier, Hüttenkäse, Schinken, Spinat, Salz und Pfeffer zugeben, 15 Sek./Linkslauf/Stufe 3 vermischen.",
+   "In die Auflaufform gießen, mit Mozzarella und Parmesan belegen und 20 Min. backen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 180,
+   "min": [
+    20,
+    20
+   ],
+   "form": {
+    "typ": "eckig",
+    "w": 20,
+    "h": 20
+   }
+  },
+  "veg": "Parmaschinken durch Räuchertofu ersetzen und vegetarischen Hartkäse statt Parmesan nehmen (Parmesan enthält tierisches Lab).",
+  "bild": "a golden baked frittata with red peppers, spinach and melted mozzarella in a ceramic baking dish, one slice cut out",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "brokkoli-auflauf",
+  "titel": "Skandinavischer Brokkoli-Hüttenkäse-Auflauf",
+  "kat": "Hauptgerichte",
+  "tags": [
+   "High Protein",
+   "Meal Prep"
+  ],
+  "portionen": 2,
+  "zeit": {
+   "vor": 10,
+   "gesamt": 40
+  },
+  "quelle": "@signeaagaardboysen (Instagram)",
+  "naehrOriginal": {
+   "kcal": 425,
+   "p": 60
+  },
+  "zutaten": [
+   {
+    "a": 1,
+    "u": "Stk",
+    "i": "brokkoli",
+    "n": "Brokkoli",
+    "np": "Brokkoli",
+    "x": "ca. 500 g, in sehr kleine Stücke geschnitten",
+    "r": "halb"
+   },
+   {
+    "a": 2,
+    "u": "Stk",
+    "i": "ei",
+    "n": "Ei",
+    "np": "Eier",
+    "r": "ganz"
+   },
+   {
+    "a": 200,
+    "u": "g",
+    "i": "kochschinken",
+    "n": "Kochschinken",
+    "x": "oder eine andere Proteinquelle",
+    "veg": {
+     "i": "tofu_geraeuchert",
+     "n": "Räuchertofu"
+    }
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "mozzarella_light",
+    "n": "Mozzarella light"
+   },
+   {
+    "a": 250,
+    "u": "g",
+    "i": "huettenkaese_mager",
+    "n": "Hüttenkäse (Magerstufe)"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "nach Geschmack"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 225 °C vorheizen (Umluft ca. 200 °C).",
+   "Brokkoli in sehr kleine Stücke schneiden, Schinken würfeln, Mozzarella zerzupfen.",
+   "Alles mit Eiern, Hüttenkäse, Salz und Pfeffer vermischen und in eine Auflaufform geben.",
+   "Im Ofen ca. 30 Min. backen, bis die Oberfläche goldbraun ist."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Ofen auf 225 °C vorheizen.",
+   "Brokkoli in Röschen in den Mixtopf, 4 Sek./Stufe 5 zerkleinern.",
+   "Schinken in Stücken und Mozzarella zugeben, 3 Sek./Stufe 4.",
+   "Eier, Hüttenkäse, Salz und Pfeffer zugeben, 20 Sek./Linkslauf/Stufe 3 vermischen.",
+   "In eine Auflaufform füllen und ca. 30 Min. backen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 225,
+   "min": [
+    30,
+    30
+   ],
+   "form": {
+    "typ": "eckig",
+    "w": 20,
+    "h": 25
+   }
+  },
+  "veg": "Schinken durch Räuchertofu oder 1 Dose Kichererbsen ersetzen.",
+  "bild": "a rustic baked casserole of finely chopped broccoli, ham, cottage cheese and golden melted mozzarella in an oval baking dish",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "pancake-bowl",
+  "titel": "Protein-Pancake-Bowl aus dem Ofen",
+  "kat": "Frühstück",
+  "tags": [
+   "High Protein",
+   "Vegetarisch"
+  ],
+  "portionen": 1,
+  "zeit": {
+   "vor": 5,
+   "gesamt": 30
+  },
+  "quelle": "@keithorourkept nach @adamhoad_coaching (Instagram)",
+  "naehrOriginal": {
+   "kcal": 400,
+   "p": 40,
+   "c": 38,
+   "f": 9
+  },
+  "zutaten": [
+   {
+    "a": 1,
+    "u": "Stk",
+    "i": "ei",
+    "n": "Ei",
+    "np": "Eier",
+    "r": "ganz"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "beeren",
+    "n": "Obst oder Beeren nach Wahl"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "gr_joghurt_0",
+    "n": "griechischer Joghurt 0 %"
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "whey",
+    "n": "Whey-Proteinpulver",
+    "x": "1 Messlöffel"
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "mehl",
+    "n": "Weizenmehl"
+   },
+   {
+    "a": 70,
+    "u": "ml",
+    "i": "milch_fettarm",
+    "n": "fettarme Milch (1,5 %)"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "backpulver",
+    "n": "Backpulver"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 160 °C vorheizen.",
+   "Die Hälfte des Obstes mit allen übrigen Zutaten in eine ofenfeste Glasform geben.",
+   "Gründlich verrühren, bis keine Klümpchen mehr da sind.",
+   "Mit dem restlichen Obst belegen.",
+   "Im vorgeheizten Ofen 20–25 Min. backen.",
+   "Kurz abkühlen lassen und genießen."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Ofen auf 160 °C vorheizen.",
+   "Ei, Joghurt, Proteinpulver, Mehl, Milch und Backpulver in den Mixtopf, 15 Sek./Stufe 4 verrühren.",
+   "Die Hälfte des Obstes in die ofenfeste Form geben, Teig darübergießen, restliches Obst darauf verteilen.",
+   "20–25 Min. backen, kurz abkühlen lassen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 160,
+   "min": [
+    20,
+    25
+   ],
+   "form": {
+    "typ": "proPortion"
+   }
+  },
+  "veg": null,
+  "bild": "a baked fluffy protein pancake in a small glass baking dish topped with mixed berries, golden edges",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "eierreis-garnelen",
+  "titel": "Gebratener Eierreis mit Garnelen (Low Fat)",
+  "kat": "Hauptgerichte",
+  "tags": [
+   "High Protein",
+   "Schnell"
+  ],
+  "portionen": 1,
+  "portionText": "1 große Portion",
+  "zeit": {
+   "vor": 5,
+   "gesamt": 20
+  },
+  "quelle": "@bethanyydobson (Instagram)",
+  "naehrOriginal": {
+   "kcal": 384,
+   "p": 51,
+   "c": 33,
+   "f": 3
+  },
+  "zutaten": [
+   {
+    "a": 240,
+    "u": "g",
+    "i": "garnelen",
+    "n": "Riesengarnelen (TK)",
+    "x": "aufgetaut",
+    "veg": {
+     "i": "tofu",
+     "n": "Tofu (fest), gewürfelt"
+    }
+   },
+   {
+    "a": 100,
+    "u": "ml",
+    "i": "eiklar",
+    "n": "Eiklar",
+    "x": "ca. 3 Eiweiß"
+   },
+   {
+    "a": 80,
+    "u": "g",
+    "i": "reis_gekocht",
+    "n": "gekochter Jasminreis",
+    "x": "am besten vom Vortag"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "blumenkohlreis",
+    "n": "Blumenkohlreis"
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "gemuese_mix",
+    "n": "Gemüsemischung (TK)",
+    "x": "z. B. Erbsen, Mais, Karotte"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "sojasosse",
+    "n": "Sojasoße"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "sriracha",
+    "n": "scharfe Soße (z. B. Sriracha)"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "olivenoel",
+    "n": "Olivenöl",
+    "x": "oder Sprühöl"
+   }
+  ],
+  "schritte": [
+   "Eine beschichtete Pfanne oder einen Wok mit dem Öl stark erhitzen.",
+   "Garnelen 2–3 Min. braten, bis sie rosa sind, herausnehmen.",
+   "Gemüse und Blumenkohlreis 4–5 Min. braten.",
+   "Reis zugeben und 2 Min. mitbraten.",
+   "Alles an den Rand schieben, Eiklar in die Mitte gießen, stocken lassen und zerteilen.",
+   "Garnelen, Sojasoße und scharfe Soße unterrühren und sofort servieren."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Gemüsemischung und Blumenkohlreis in den Gareinsatz, Garnelen in den Varoma-Behälter legen.",
+   "500 g Wasser in den Mixtopf, Gareinsatz einhängen, Varoma aufsetzen und 12 Min./Varoma/Stufe 1 garen. Wasser abgießen.",
+   "Für das Braten-Aroma: Öl in einer Pfanne erhitzen, Reis und Gemüse 2 Min. braten, Eiklar zugeben und stocken lassen, Garnelen und Soßen unterrühren."
+  ],
+  "veg": "Garnelen durch festen Tofu oder Edamame ersetzen (gleiche Menge).",
+  "bild": "a big bowl of egg fried rice with plump king prawns, mixed vegetables and cauliflower rice, chopsticks resting on the bowl",
+  "fragen": [
+   "Keine Zubereitung auf dem Screenshot. Passt mein Pfannen-Vorschlag?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "haehnchensalat-caesar",
+  "titel": "Knackiger Hähnchensalat mit Caesar-Joghurt-Dressing",
+  "kat": "Salate & Suppen",
+  "tags": [
+   "High Protein",
+   "Meal Prep"
+  ],
+  "portionen": 2,
+  "portionText": "2 große Portionen",
+  "zeit": {
+   "vor": 15,
+   "gesamt": 35
+  },
+  "quelle": "@madelainerascan (Instagram)",
+  "naehrOriginal": {
+   "kcal": 460,
+   "p": 74,
+   "c": 14,
+   "f": 10
+  },
+  "zutaten": [
+   {
+    "g": "Salat"
+   },
+   {
+    "a": 400,
+    "u": "g",
+    "i": "haehnchen_gegart",
+    "n": "gegarte Hähnchenbrust, gezupft",
+    "x": "ca. 530 g roh",
+    "veg": {
+     "i": "kichererbsen",
+     "n": "Kichererbsen (abgetropft)"
+    }
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "staudensellerie",
+    "n": "Staudensellerie"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "karotte",
+    "n": "Karotten"
+   },
+   {
+    "a": 40,
+    "u": "g",
+    "i": "rote_zwiebel",
+    "n": "rote Zwiebel"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "zitronensaft",
+    "n": "Zitronensaft"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "nach Geschmack"
+   },
+   {
+    "g": "Caesar-Dressing"
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "gr_joghurt_0",
+    "n": "griechischer Joghurt 0 %"
+   },
+   {
+    "a": 15,
+    "u": "g",
+    "i": "parmesan",
+    "n": "Parmesan, gerieben",
+    "veg": {
+     "n": "vegetarischer Hartkäse, gerieben"
+    }
+   },
+   {
+    "a": 2,
+    "u": "TL",
+    "i": "dijon",
+    "n": "Dijonsenf",
+    "x": "oder mehr"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "knoblauchpulver",
+    "n": "Knoblauchpulver"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "zitronensaft",
+    "n": "Zitronensaft"
+   },
+   {
+    "a": 3,
+    "u": "EL",
+    "i": "petersilie",
+    "n": "gehackte Petersilie",
+    "x": "großzügig"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "großzügig"
+   }
+  ],
+  "schritte": [
+   "Hähnchenbrust in leicht siedendem Wasser ca. 15 Min. gar ziehen lassen (Kerntemperatur ca. 74 °C), dann mit zwei Gabeln zerzupfen.",
+   "Sellerie, Karotten und Zwiebel fein würfeln bzw. raspeln.",
+   "Alle Dressing-Zutaten glatt verrühren.",
+   "Hähnchen und Gemüse mit Zitronensaft, Salz, Pfeffer und dem Dressing vermengen.",
+   "Sofort essen oder in Gläsern für 2–3 Tage im Kühlschrank aufbewahren."
+  ],
+  "schritteStatus": "teilweise ergänzt",
+  "tm": [
+   "500 g Wasser in den Mixtopf, Hähnchenbrust in den Varoma legen, 25 Min./Varoma/Stufe 1 garen. Wasser abgießen.",
+   "Hähnchen in Stücken in den Mixtopf, 5 Sek./Linkslauf/Stufe 4 zerzupfen, umfüllen.",
+   "Parmesan in den Mixtopf, 10 Sek./Stufe 10 reiben. Petersilie zugeben, 3 Sek./Stufe 7.",
+   "Joghurt, Senf, Knoblauchpulver, Zitronensaft, Salz und Pfeffer zugeben, 10 Sek./Stufe 3 verrühren, umfüllen.",
+   "Sellerie, Karotten und Zwiebel in Stücken in den Mixtopf, 4 Sek./Stufe 4,5 zerkleinern.",
+   "Hähnchen und Dressing zugeben, 20 Sek./Linkslauf/Stufe 2 vermengen."
+  ],
+  "veg": "Hähnchen durch 2 Dosen Kichererbsen ersetzen und vegetarischen Hartkäse nehmen. Für mehr Protein: 100 g Feta zerbröseln.",
+  "bild": "a glass jar and a bowl of creamy shredded chicken salad with celery, carrot ribbons, red onion and parsley",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "frittata-suesskartoffel",
+  "titel": "Frittata mit Süßkartoffel & Salat",
+  "kat": "Hauptgerichte",
+  "tags": [
+   "High Protein"
+  ],
+  "portionen": 2,
+  "zeit": {
+   "vor": 10,
+   "gesamt": 30
+  },
+  "quelle": "Instagram (Screenshot ohne Namen)",
+  "naehrOriginal": {
+   "kcal": 428,
+   "p": 33,
+   "c": 36,
+   "f": 18
+  },
+  "zutaten": [
+   {
+    "g": "Frittata"
+   },
+   {
+    "a": 4,
+    "u": "Stk",
+    "i": "ei",
+    "n": "Ei (M)",
+    "np": "Eier (M)",
+    "r": "ganz"
+   },
+   {
+    "a": 120,
+    "u": "ml",
+    "i": "eiklar",
+    "n": "Eiklar"
+   },
+   {
+    "a": 120,
+    "u": "g",
+    "i": "zucchini",
+    "n": "Zucchini"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "oregano",
+    "n": "getrockneter Oregano"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "olivenoel",
+    "n": "Olivenöl"
+   },
+   {
+    "a": 80,
+    "u": "g",
+    "i": "huettenkaese_mager",
+    "n": "Hüttenkäse (fettarm)"
+   },
+   {
+    "a": 50,
+    "u": "g",
+    "i": "cheddar_light",
+    "n": "geriebener Cheddar light"
+   },
+   {
+    "a": 0.5,
+    "u": "Stk",
+    "i": "rote_zwiebel",
+    "n": "rote Zwiebel",
+    "np": "rote Zwiebeln",
+    "r": "halb"
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "suesskartoffel_gegart",
+    "n": "gegarte Süßkartoffel"
+   },
+   {
+    "g": "Salat (für Volumen & Ballaststoffe)"
+   },
+   {
+    "a": 70,
+    "u": "g",
+    "i": "gurke",
+    "n": "Salatgurke"
+   },
+   {
+    "a": 0.5,
+    "u": "Stk",
+    "i": "paprika",
+    "n": "rote Paprika",
+    "np": "rote Paprika",
+    "r": "halb"
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "kirschtomaten",
+    "n": "Kirschtomaten"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "balsamico",
+    "n": "Aceto balsamico"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 180 °C vorheizen. Eine ofenfeste Pfanne bei mittlerer Hitze erhitzen und das Öl hineingeben.",
+   "Zwiebel und Zucchini würfeln und 2–3 Min. andünsten. Gewürfelte Süßkartoffel zugeben.",
+   "Eier, Eiklar, Hüttenkäse und Oregano verquirlen, salzen und pfeffern. Über das Gemüse gießen und mit dem Käse bestreuen.",
+   "Auf dem Herd 2–3 Min. stocken lassen, dann in den Ofen stellen und 10–15 Min. backen, bis die Frittata fest ist.",
+   "Herausnehmen (Vorsicht, heißer Griff!), in 2 Portionen teilen und mit dem Salat servieren, der mit Balsamico beträufelt ist."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Ofen auf 180 °C vorheizen.",
+   "Zwiebel und Zucchini in Stücken in den Mixtopf, 4 Sek./Stufe 4 zerkleinern. Öl zugeben, 3 Min./120 °C/Stufe 1 dünsten.",
+   "Inhalt mit der gewürfelten Süßkartoffel in eine ofenfeste Pfanne geben.",
+   "Eier, Eiklar, Hüttenkäse, Oregano, Salz und Pfeffer in den Mixtopf, 10 Sek./Stufe 4 verquirlen. Über das Gemüse gießen, Käse darüberstreuen.",
+   "2–3 Min. auf dem Herd stocken lassen, dann 10–15 Min. im Ofen backen. Salat schneiden und mit Balsamico servieren."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 180,
+   "min": [
+    10,
+    15
+   ],
+   "form": {
+    "typ": "rund",
+    "d": 24
+   }
+  },
+  "veg": null,
+  "bild": "a golden frittata with sweet potato cubes and zucchini in a cast iron pan, a fresh salad of cucumber, cherry tomatoes and red pepper with balsamic on the side",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "cookie-dough-riegel",
+  "titel": "Protein-Cookie-Dough-Riegel mit Schokoschicht",
+  "kat": "Süßes",
+  "tags": [
+   "Vegetarisch",
+   "Meal Prep"
+  ],
+  "portionen": 9,
+  "portionText": "9 Riegel",
+  "zeit": {
+   "vor": 15,
+   "gesamt": 75
+  },
+  "quelle": "@lovelydelites (Instagram)",
+  "zutaten": [
+   {
+    "g": "Cookie-Dough-Schicht"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "mandelmehl",
+    "n": "gemahlene Mandeln, blanchiert"
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "whey",
+    "n": "Vanille-Proteinpulver"
+   },
+   {
+    "a": 65,
+    "u": "g",
+    "i": "mandelmus",
+    "n": "Mandelmus",
+    "x": "oder Erdnussmus"
+   },
+   {
+    "a": 60,
+    "u": "ml",
+    "i": "ahornsirup",
+    "n": "Ahornsirup"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "vanille",
+    "n": "Vanilleextrakt"
+   },
+   {
+    "a": 1,
+    "u": "Prise",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": 60,
+    "u": "g",
+    "i": "schokodrops",
+    "n": "Mini-Schokodrops"
+   },
+   {
+    "a": 3,
+    "u": "EL",
+    "i": "milch",
+    "n": "Milch nach Wahl",
+    "x": "2–4 EL, je nach Konsistenz"
+   },
+   {
+    "g": "Schokoschicht"
+   },
+   {
+    "a": 130,
+    "u": "g",
+    "i": "schokodrops",
+    "n": "Zartbitter-Schokodrops"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "kokosoel",
+    "n": "Kokosöl"
+   }
+  ],
+  "schritte": [
+   "Eine kleine Form (ca. 20 × 20 cm) mit Backpapier auslegen.",
+   "In einer Schüssel Ahornsirup, Mandelmus und Vanille glatt rühren.",
+   "Gemahlene Mandeln, Proteinpulver und Salz unterrühren. Esslöffelweise Milch zugeben, bis ein formbarer Teig entsteht.",
+   "Mini-Schokodrops unterheben und den Teig gleichmäßig in die Form drücken.",
+   "Zartbitter-Schokodrops mit Kokosöl schmelzen (Wasserbad oder Mikrowelle in 30-Sek.-Schritten) und auf dem Teig verstreichen.",
+   "Mindestens 1 Std. kühlen (oder 30 Min. ins Gefrierfach), dann in 9 Riegel schneiden. Im Kühlschrank aufbewahren."
+  ],
+  "schritteStatus": "teilweise ergänzt",
+  "tm": [
+   "Form mit Backpapier auslegen.",
+   "Ahornsirup, Mandelmus und Vanille in den Mixtopf, 10 Sek./Stufe 3.",
+   "Gemahlene Mandeln, Proteinpulver, Salz und 2 EL Milch zugeben, 20 Sek./Stufe 4. Bei Bedarf mehr Milch zugeben, 5 Sek./Stufe 4.",
+   "Mini-Schokodrops zugeben, 10 Sek./Linkslauf/Stufe 3 unterheben. Teig in die Form drücken. Mixtopf spülen.",
+   "Zartbitter-Schokodrops und Kokosöl in den Mixtopf, 3 Min./50 °C/Stufe 2 schmelzen, auf dem Teig verstreichen.",
+   "1 Std. kühlen und in 9 Riegel schneiden."
+  ],
+  "backen": {
+   "art": "Kühlen",
+   "temp": null,
+   "min": [
+    60,
+    60
+   ],
+   "form": {
+    "typ": "eckig",
+    "w": 20,
+    "h": 20
+   }
+  },
+  "veg": null,
+  "bild": "squares of no-bake cookie dough protein bars with a glossy dark chocolate top layer and mini chocolate chips, stacked on parchment",
+  "fragen": [
+   "Die Anleitung ist auf dem Screenshot abgeschnitten. Mein Vorschlag: Form 20 × 20 cm, 1 Std. kühlen. Passt das, oder hast du einen zweiten Screenshot?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "schinken-kaese-scones",
+  "titel": "Herzhafte Hüttenkäse-Scones mit Schinken & Cheddar",
+  "kat": "Brot & Gebäck",
+  "tags": [
+   "High Protein"
+  ],
+  "portionen": 8,
+  "portionText": "8 Scones",
+  "zeit": {
+   "vor": 15,
+   "gesamt": 35
+  },
+  "quelle": "@gatherednutrition (Instagram)",
+  "zutaten": [
+   {
+    "a": 225,
+    "u": "g",
+    "i": "huettenkaese",
+    "n": "Hüttenkäse"
+   },
+   {
+    "a": 60,
+    "u": "ml",
+    "i": "milch",
+    "n": "Milch",
+    "x": "plus etwas zum Bestreichen"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "honig",
+    "n": "Honig"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "butter",
+    "n": "gesalzene Butter, geschmolzen"
+   },
+   {
+    "a": 200,
+    "u": "g",
+    "i": "kochschinken",
+    "n": "Kochschinken, fein gewürfelt",
+    "veg": {
+     "i": "veg_schinken",
+     "n": "vegetarischer Aufschnitt, gewürfelt"
+    }
+   },
+   {
+    "a": 115,
+    "u": "g",
+    "i": "cheddar",
+    "n": "kräftiger Cheddar, gerieben"
+   },
+   {
+    "a": 20,
+    "u": "g",
+    "i": "fruehlingszwiebel",
+    "n": "Frühlingszwiebeln oder Schnittlauch, gehackt"
+   },
+   {
+    "a": 260,
+    "u": "g",
+    "i": "mehl_550",
+    "n": "Weizenmehl Type 550"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "backpulver",
+    "n": "Backpulver"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "natron",
+    "n": "Natron"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "salz",
+    "n": "Meersalz"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "pfeffer",
+    "n": "schwarzer Pfeffer"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 220 °C Ober-/Unterhitze vorheizen, ein Blech mit Backpapier auslegen.",
+   "Hüttenkäse, Milch, Honig und geschmolzene Butter verrühren.",
+   "Mehl, Backpulver, Natron, Salz und Pfeffer in einer großen Schüssel mischen. Schinken, Cheddar und Frühlingszwiebeln untermischen.",
+   "Die feuchten Zutaten zugeben und nur kurz zu einem groben Teig verkneten (nicht zu lange kneten).",
+   "Teig auf der bemehlten Fläche zu einem ca. 3 cm hohen Kreis formen und in 8 Tortenstücke schneiden. Mit etwas Abstand aufs Blech legen.",
+   "Mit Milch bestreichen und 18–20 Min. goldbraun backen."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Ofen auf 220 °C vorheizen.",
+   "Cheddar in Stücken in den Mixtopf, 8 Sek./Stufe 7 reiben. Frühlingszwiebeln zugeben, 3 Sek./Stufe 5, umfüllen.",
+   "Hüttenkäse, Milch, Honig und Butter in den Mixtopf, 10 Sek./Stufe 4.",
+   "Mehl, Backpulver, Natron, Salz, Pfeffer, Schinken, Käse und Frühlingszwiebeln zugeben, 30 Sek./Teig-Modus kneten.",
+   "Teig formen, in 8 Stücke schneiden, mit Milch bestreichen und 18–20 Min. backen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 220,
+   "min": [
+    18,
+    20
+   ],
+   "form": null
+  },
+  "veg": "Statt Schinken vegetarischen Aufschnitt oder 80 g getrocknete Tomaten nehmen.",
+  "bild": "golden savory cottage cheese scones with diced ham, sharp cheddar and chives, one broken open, on a wire rack",
+  "fragen": [
+   "Auf dem Screenshot steht nur die Zutatenliste. Ich habe Scones (220 °C, 18–20 Min.) angenommen. Waren es im Video vielleicht Brötchen oder Muffins?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "kaese-tomaten-brot",
+  "titel": "Käse-Tomaten-Hüttenkäse-Brötchen",
+  "kat": "Brot & Gebäck",
+  "tags": [
+   "Airfryer",
+   "Vegetarisch"
+  ],
+  "portionen": 1,
+  "portionText": "1 Brötchen",
+  "zeit": {
+   "vor": 5,
+   "gesamt": 25
+  },
+  "quelle": "@cakeontherun (Instagram)",
+  "zutaten": [
+   {
+    "a": 60,
+    "u": "g",
+    "i": "mehl",
+    "n": "Weizenmehl",
+    "x": "3 gehäufte EL"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "backpulver",
+    "n": "Backpulver"
+   },
+   {
+    "a": 50,
+    "u": "g",
+    "i": "huettenkaese",
+    "n": "Hüttenkäse",
+    "x": "2 EL"
+   },
+   {
+    "a": 10,
+    "u": "g",
+    "i": "reibekaese",
+    "n": "Käse, fein gewürfelt",
+    "x": "1 EL"
+   },
+   {
+    "a": 15,
+    "u": "g",
+    "i": "tomate",
+    "n": "Tomate, fein gewürfelt",
+    "x": "1 EL"
+   }
+  ],
+  "schritte": [
+   "Alle Zutaten in einer Schüssel mischen, bis sie zusammenklumpen.",
+   "Mit den Händen zu einer Kugel formen. Der Teig soll weich, aber NICHT klebrig sein, sonst etwas Mehl zugeben. Oben mit einem scharfen Messer einschneiden.",
+   "Im Airfryer bei 180 °C 20 Min. backen oder im Ofen bei 180 °C 35 Min. Ist es in der Mitte noch nicht durch, umdrehen und ohne Backpapier weitere 3–5 Min. backen."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Mehl, Backpulver, Hüttenkäse, Käse und Tomate in den Mixtopf, 20 Sek./Teig-Modus kneten.",
+   "Zu einer Kugel formen, einschneiden und wie beschrieben im Airfryer (20 Min./180 °C) oder Ofen (35 Min./180 °C) backen."
+  ],
+  "backen": {
+   "art": "Airfryer",
+   "temp": 180,
+   "min": [
+    20,
+    20
+   ],
+   "form": null
+  },
+  "veg": null,
+  "bild": "a small round rustic bread roll with a scored top, flecks of tomato and melted cheese, golden crust",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "pizza-kaeserand",
+  "titel": "Pizza mit Käserand aus 2-Zutaten-Teig",
+  "kat": "Hauptgerichte",
+  "tags": [
+   "High Protein"
+  ],
+  "portionen": 1,
+  "portionText": "1 Pizza",
+  "zeit": {
+   "vor": 10,
+   "gesamt": 25
+  },
+  "quelle": "@bethanyydobson (Instagram)",
+  "naehrOriginal": {
+   "kcal": 553,
+   "p": 48,
+   "c": 69,
+   "f": 6
+  },
+  "zutaten": [
+   {
+    "g": "Teig"
+   },
+   {
+    "a": 75,
+    "u": "g",
+    "i": "mehl",
+    "n": "Weizenmehl"
+   },
+   {
+    "a": 0.75,
+    "u": "TL",
+    "i": "backpulver",
+    "n": "Backpulver",
+    "x": "ersetzt selbsttreibendes Mehl"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "gr_joghurt_0",
+    "n": "griechischer Joghurt 0 %"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "kraeuter",
+    "n": "gemischte Kräuter"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "knoblauchpulver",
+    "n": "Knoblauchpulver"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": 10,
+    "u": "g",
+    "i": "kaese_light",
+    "n": "Light-Reibekäse",
+    "x": "für den gefüllten Rand"
+   },
+   {
+    "g": "Belag"
+   },
+   {
+    "a": 120,
+    "u": "g",
+    "i": "haehnchen_gegart",
+    "n": "gegarte Hähnchenbrust",
+    "veg": {
+     "i": "tofu_geraeuchert",
+     "n": "Räuchertofu"
+    }
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "zwiebel",
+    "n": "Zwiebel"
+   },
+   {
+    "a": 50,
+    "u": "g",
+    "i": "paprika",
+    "n": "Paprika"
+   },
+   {
+    "a": 10,
+    "u": "g",
+    "i": "kaese_light",
+    "n": "Light-Reibekäse"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 220 °C vorheizen, ein Blech mit Backpapier auslegen.",
+   "Mehl, Backpulver, Joghurt, Kräuter, Knoblauchpulver und Salz zu einem glatten Teig verkneten (bei Bedarf etwas Mehl zugeben).",
+   "Teig auf dem Backpapier rund ausrollen. Den Käse für den Rand ringsum auf den äußeren Rand legen, den Teigrand darüberklappen und andrücken.",
+   "Mit Hähnchen, Zwiebel- und Paprikastreifen belegen und mit dem restlichen Käse bestreuen.",
+   "12–15 Min. backen, bis der Rand goldbraun ist."
+  ],
+  "schritteStatus": "ergänzt",
+  "tm": [
+   "Ofen auf 220 °C vorheizen.",
+   "Mehl, Backpulver, Joghurt, Kräuter, Knoblauchpulver und Salz in den Mixtopf, 1 Min./Teig-Modus kneten.",
+   "Teig ausrollen, Rand mit Käse füllen und umklappen. Zwiebel und Paprika in Stücken in den Mixtopf, 3 Sek./Stufe 4.",
+   "Pizza belegen und 12–15 Min. backen."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 220,
+   "min": [
+    12,
+    15
+   ],
+   "form": null
+  },
+  "veg": "Hähnchen durch Räuchertofu oder Champignons ersetzen.",
+  "bild": "a homemade thin pizza with a stuffed cheesy crust, topped with chicken, red onion and peppers, on a wooden pizza board",
+  "fragen": [
+   "Keine Zubereitung auf dem Screenshot. Gehört eine Tomatensoße auf die Pizza? Und wie viel Zwiebel/Paprika (ich habe 30 g und 50 g angenommen)?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "spinat-dip",
+  "titel": "Cremiger Spinat-Dip aus dem Airfryer",
+  "kat": "Soßen & Dips",
+  "tags": [
+   "Airfryer",
+   "Vegetarisch",
+   "Schnell"
+  ],
+  "portionen": 4,
+  "zeit": {
+   "vor": 5,
+   "gesamt": 12
+  },
+  "quelle": "@breakthroughbyjill (Instagram)",
+  "naehrOriginal": {
+   "kcal": 91,
+   "p": 7.2,
+   "c": 3.9,
+   "f": 4.2
+  },
+  "zutaten": [
+   {
+    "a": 225,
+    "u": "g",
+    "i": "huettenkaese",
+    "n": "Hüttenkäse"
+   },
+   {
+    "a": 150,
+    "u": "g",
+    "i": "spinat_tk",
+    "n": "gehackter Spinat (TK)",
+    "x": "aufgetaut, gut ausgedrückt"
+   },
+   {
+    "a": 0.5,
+    "u": "EL",
+    "i": "olivenoel",
+    "n": "Olivenöl"
+   },
+   {
+    "a": 20,
+    "u": "g",
+    "i": "reibekaese",
+    "n": "geriebener Käse",
+    "x": "z. B. Cheddar- oder Gouda-Mix"
+   },
+   {
+    "a": 0.5,
+    "u": "TL",
+    "i": "knoblauchpulver",
+    "n": "Knoblauchpulver"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "zwiebelpulver",
+    "n": "Zwiebelpulver"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "nach Geschmack"
+   },
+   {
+    "a": 35,
+    "u": "g",
+    "i": "paprika",
+    "n": "rote Paprika, fein gewürfelt",
+    "x": "optional, oder Chiliflocken",
+    "opt": true
+   }
+  ],
+  "schritte": [
+   "Hüttenkäse, Olivenöl und Gewürze glatt pürieren.",
+   "Mit dem Spinat (und nach Wunsch Paprika) in einem gefetteten Auflaufförmchen (ca. 250 ml) mischen und mit Käse bestreuen.",
+   "Im Airfryer bei 180 °C ca. 5 Min. backen, bis der Käse goldbraun ist.",
+   "Mit Tortilla-Chips oder Gemüsesticks servieren."
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "Hüttenkäse, Olivenöl, Knoblauch- und Zwiebelpulver, Salz und Pfeffer in den Mixtopf, 20 Sek./Stufe 6 pürieren.",
+   "Spinat (und Paprika) zugeben, 15 Sek./Linkslauf/Stufe 3 vermischen.",
+   "In ein gefettetes Förmchen füllen, mit Käse bestreuen und 5 Min. im Airfryer (180 °C) backen."
+  ],
+  "backen": {
+   "art": "Airfryer",
+   "temp": 180,
+   "min": [
+    5,
+    5
+   ],
+   "form": {
+    "typ": "rund",
+    "d": 10
+   }
+  },
+  "veg": null,
+  "bild": "a bubbling creamy spinach dip with a golden cheese crust in a small white ramekin, tortilla chips and vegetable sticks around it",
+  "fragen": [
+   "Die Temperatur für den Airfryer fehlt. Sind 180 °C für dich okay?"
+  ],
+  "bildDatei": null
+ },
+ {
+  "id": "chocolate-oats",
+  "titel": "Double-Chocolate Blended Oats mit Blumenkohl",
+  "kat": "Frühstück",
+  "tags": [
+   "Vegetarisch",
+   "Vegan"
+  ],
+  "portionen": 2,
+  "portionText": "2 Gläser",
+  "zeit": {
+   "vor": 10,
+   "gesamt": 40
+  },
+  "quelle": "@firsttakehadrian (Instagram), Hype or Hoax Ep. 263",
+  "naehrOriginal": {
+   "kcal": 250,
+   "p": 25
+  },
+  "zutaten": [
+   {
+    "a": 0.5,
+    "u": "Stk",
+    "i": "blumenkohl",
+    "n": "Blumenkohl",
+    "np": "Blumenkohl",
+    "x": "ca. 300 g",
+    "r": "halb"
+   },
+   {
+    "a": 1,
+    "u": "Stk",
+    "i": "banane",
+    "n": "reife Banane",
+    "np": "reife Bananen",
+    "r": "halb"
+   },
+   {
+    "a": 100,
+    "u": "g",
+    "i": "tofu",
+    "n": "Tofu (fest oder Seidentofu)",
+    "x": "¼ Block"
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "haferflocken",
+    "n": "Haferflocken"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "kakao",
+    "n": "Backkakao"
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "ahornsirup",
+    "n": "Ahornsirup oder Süße nach Wahl",
+    "x": "nach Geschmack"
+   },
+   {
+    "a": 1,
+    "u": "Prise",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "vanille",
+    "n": "Vanilleextrakt"
+   },
+   {
+    "a": 120,
+    "u": "ml",
+    "i": "sojadrink",
+    "n": "Sojadrink"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "schokodrops",
+    "n": "Schokodrops",
+    "x": "geschmolzen, für die Knusperschicht"
+   }
+  ],
+  "schritte": [
+   "Blumenkohl in Röschen teilen und in Wasser kochen, bis er ganz weich ist (ca. 12–15 Min.). Abtropfen und etwas abkühlen lassen.",
+   "Blumenkohl mit Banane, Haferflocken, Tofu, Kakao, Süße, Salz, Vanille und Sojadrink in den Mixer geben.",
+   "Alles super glatt, dick und cremig mixen.",
+   "In Gläser füllen und die Oberfläche glatt streichen.",
+   "Schokodrops schmelzen und darübergießen.",
+   "Mit einer kleinen Prise Salz bestreuen und fest werden lassen, bis eine knackige Schicht entsteht. Dann die Schokoschicht knacken und genießen!"
+  ],
+  "schritteStatus": "original",
+  "tm": [
+   "500 g Wasser in den Mixtopf, Blumenkohlröschen in den Varoma, 20 Min./Varoma/Stufe 1 garen. Wasser abgießen.",
+   "Blumenkohl, Banane, Haferflocken, Tofu, Kakao, Süße, Salz, Vanille und Sojadrink in den Mixtopf, 1 Min./Stufe 6–10 schrittweise ansteigend super glatt mixen.",
+   "In Gläser füllen. Mixtopf spülen.",
+   "Schokodrops in den Mixtopf, 2 Min./50 °C/Stufe 2 schmelzen, über die Gläser gießen und fest werden lassen."
+  ],
+  "veg": null,
+  "bild": "two glasses of thick creamy chocolate blended oats with a cracked glossy dark chocolate shell on top, a spoon and a banana beside them",
+  "hinweis": "Das Original nennt 250 kcal pro Portion, sagt aber nicht, für wie viele Portionen. Ich habe 2 Gläser angenommen.",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "brokkoli-cheddar-suppe",
+  "titel": "High-Protein Hähnchen-Brokkoli-Cheddar-Suppe",
+  "kat": "Salate & Suppen",
+  "tags": [
+   "High Protein",
+   "Schnell"
+  ],
+  "portionen": 1,
+  "zeit": {
+   "vor": 5,
+   "gesamt": 20
+  },
+  "quelle": "@firsttakehadrian (Instagram), Hype or Hoax Ep. 293",
+  "zutaten": [
+   {
+    "a": 70,
+    "u": "g",
+    "i": "haehnchen_gegart",
+    "n": "gegarte Hähnchenbrust, gezupft",
+    "veg": {
+     "i": "kichererbsen",
+     "n": "Kichererbsen (abgetropft)"
+    }
+   },
+   {
+    "a": 35,
+    "u": "g",
+    "i": "cheddar_light",
+    "n": "kräftiger Cheddar light, gerieben"
+   },
+   {
+    "a": 50,
+    "u": "g",
+    "i": "huettenkaese_mager",
+    "n": "Hüttenkäse (Magerstufe)"
+   },
+   {
+    "a": 75,
+    "u": "g",
+    "i": "brokkoli",
+    "n": "Brokkoliröschen"
+   },
+   {
+    "a": 30,
+    "u": "g",
+    "i": "karotte",
+    "n": "Karotte, geraspelt"
+   },
+   {
+    "a": 210,
+    "u": "ml",
+    "i": "huehnerbruehe",
+    "n": "Hühnerbrühe",
+    "veg": {
+     "i": "gemuesebruehe",
+     "n": "Gemüsebrühe"
+    }
+   },
+   {
+    "a": null,
+    "u": "",
+    "i": "salz",
+    "n": "Salz, Pfeffer",
+    "x": "nach Geschmack"
+   }
+  ],
+  "schritte": [
+   "Brühe in einem Topf bei mittlerer bis hoher Hitze erhitzen. Gehackten Brokkoli und Karotte zugeben, aufkochen und 8–10 Min. köcheln, bis das Gemüse weich ist.",
+   "Hähnchen unterrühren und 2 Min. erwärmen.",
+   "Währenddessen den Hüttenkäse ganz glatt pürieren (bei Bedarf 1–2 EL warme Brühe zugeben).",
+   "Topf vom Herd nehmen, damit die Suppe nicht mehr köchelt, sonst flocken die fettarmen Milchprodukte aus. Erst den pürierten Hüttenkäse einrühren, dann nach und nach den Cheddar unterheben, bis er geschmolzen und die Suppe cremig ist.",
+   "Mit Salz und Pfeffer abschmecken."
+  ],
+  "schritteStatus": "teilweise ergänzt",
+  "tm": [
+   "Cheddar in den Mixtopf, 8 Sek./Stufe 7 reiben, umfüllen.",
+   "Hüttenkäse in den Mixtopf, 20 Sek./Stufe 8 glatt pürieren, umfüllen.",
+   "Brokkoli und Karotte in Stücken in den Mixtopf, 4 Sek./Stufe 5 zerkleinern. Brühe zugeben, 10 Min./100 °C/Stufe 1 garen.",
+   "Hähnchen zugeben, 2 Min./90 °C/Linkslauf/Stufe 1.",
+   "Temperatur aus: Hüttenkäse und Cheddar zugeben, 1 Min./Linkslauf/Stufe 2 unterrühren (ohne Hitze!). Abschmecken."
+  ],
+  "veg": "Hähnchen durch Kichererbsen und Hühnerbrühe durch Gemüsebrühe ersetzen.",
+  "bild": "a bowl of creamy broccoli cheddar soup with shredded chicken and grated carrot, topped with a little extra cheddar",
+  "fragen": [],
+  "bildDatei": null
+ },
+ {
+  "id": "karottenpommes",
+  "titel": "Karottenpommes mit Joghurt-Schnittlauch-Dip",
+  "kat": "Snacks & Beilagen",
+  "tags": [
+   "Vegetarisch"
+  ],
+  "portionen": 1,
+  "zeit": {
+   "vor": 10,
+   "gesamt": 35
+  },
+  "quelle": "@eatinghealthyfeed (Instagram), von Tasty / Mercedes Sandoval",
+  "zutaten": [
+   {
+    "g": "Karottenpommes"
+   },
+   {
+    "a": 2,
+    "u": "Stk",
+    "i": "karotte",
+    "n": "Karotte",
+    "np": "Karotten",
+    "x": "groß",
+    "r": "halb"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "olivenoel",
+    "n": "Olivenöl"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "petersilie",
+    "n": "frische Petersilie, gehackt"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "paprikapulver",
+    "n": "Paprikapulver"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": 1,
+    "u": "TL",
+    "i": "pfeffer",
+    "n": "Pfeffer"
+   },
+   {
+    "g": "Joghurt-Schnittlauch-Dip"
+   },
+   {
+    "a": 285,
+    "u": "g",
+    "i": "gr_joghurt",
+    "n": "griechischer Joghurt natur"
+   },
+   {
+    "a": 1,
+    "u": "EL",
+    "i": "zitronensaft",
+    "n": "Zitronensaft"
+   },
+   {
+    "a": 2,
+    "u": "EL",
+    "i": "schnittlauch",
+    "n": "Schnittlauch, gehackt"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "salz",
+    "n": "Salz"
+   },
+   {
+    "a": 0.25,
+    "u": "TL",
+    "i": "pfeffer",
+    "n": "Pfeffer"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 220 °C vorheizen.",
+   "Karotten in Pommes-Stifte schneiden und in einer großen Schüssel mit Olivenöl, Petersilie, Paprikapulver, Salz und Pfeffer mischen.",
+   "Auf einem mit Backpapier belegten Blech in einer Lage verteilen und 20–25 Min. backen, nach der Hälfte wenden.",
+   "Für den Dip Joghurt, Zitronensaft, Schnittlauch, Salz und Pfeffer verrühren und zu den Pommes servieren."
+  ],
+  "schritteStatus": "teilweise ergänzt",
+  "tm": [
+   "Ofen auf 220 °C vorheizen.",
+   "Petersilie in den Mixtopf, 3 Sek./Stufe 8 hacken. Öl, Paprikapulver, Salz und Pfeffer zugeben, 5 Sek./Stufe 3. Mit den Karottenstiften in einer Schüssel mischen und wie beschrieben backen.",
+   "Schnittlauch in den Mixtopf, 3 Sek./Stufe 6. Joghurt, Zitronensaft, Salz und Pfeffer zugeben, 10 Sek./Stufe 3 verrühren."
+  ],
+  "backen": {
+   "art": "Ofen",
+   "temp": 220,
+   "min": [
+    20,
+    25
+   ],
+   "form": null
+  },
+  "veg": null,
+  "bild": "crispy oven-baked carrot fries sprinkled with parsley and paprika, with a small bowl of greek yogurt chive dip",
+  "fragen": [],
+  "bildDatei": null
+ }
+]
